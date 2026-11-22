@@ -240,13 +240,21 @@ WHERE WHFNAM = 'LLDCA'
 ORDER BY WHLIB, WHPNAM;
 
 
-Ξεκινά το βίντεο, και στα πρώτα 1 - 2 δευτ., λέω τι κάνει, θα σκοτωθεί. Αλλά όχι, ήξερε! Είναι «αρρωστάκι», δικό σας.
+//
 
-Καλημέρααα, από Αθήνα
 
-με μέιλ ήθυλε να το στείλλω, αλλά μάικροσοφτ είχαμε :)
 
-( κάτι ήξερε μια ψυχή :P και έκανε αλλαγή )
+snd-msg *info 'Hello world again';
+snd-msg *DIAG 'My diagnostic message' %TARGET(*EXT) ;
+snd-msg *STATUS 'My status message' %TARGET(*EXT) ;
+snd-msg *NOTIFY 'My notification message' %TARGET(*EXT) ;
+snd-msg *COMP 'Program has completed' %TARGET(*PGMBDY:1) ;
+
+snd-msg 'Customer: ' + customerName;
+snd-msg 'Price: ' + %char(price);
+snd-msg 'Total with TAX: ' + %char(totalPrice);
+
+
 
 
 
