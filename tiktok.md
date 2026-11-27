@@ -255,6 +255,25 @@ snd-msg 'Price: ' + %char(price);
 snd-msg 'Total with TAX: ' + %char(totalPrice);
 
 
+//
+
+
+
+
+4000
+8.5
+
+
+                   COMPUTE DCOVAMT =  DCOVAMT +
+                           ((DCOVAMT * IDXPERC1-PRM-PRC) / 100)
+-- 4340
+
+
+  NewBENAMT = CursorC0.BENAMT +
+    ( (CursorC0.BENAMT * InpIDXPERC1.PRMPRC) / 100 );
+
+-- 4320
+
 
 
 
