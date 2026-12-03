@@ -1,6 +1,6 @@
 
 
-//
+```
 
 snd-msg *info 'Hello world again';
 snd-msg *DIAG 'My diagnostic message' %TARGET(*EXT) ;
@@ -12,5 +12,5 @@ snd-msg 'Customer: ' + customerName;
 snd-msg 'Price: ' + %char(price);
 snd-msg 'Total with TAX: ' + %char(totalPrice);
 
-//
+```
 
