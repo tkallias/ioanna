@@ -14,3 +14,10 @@ snd-msg 'Total with TAX: ' + %char(totalPrice);
 
 ```
 
+```
+https://www.virustotal.com/gui/home/url
+https://www.urlvoid.com
+```
+
+
+
