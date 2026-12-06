@@ -20,4 +20,14 @@ https://www.urlvoid.com
 ```
 
 
+```
+SELECT OS_NAME, OS_VERSION, OS_RELEASE, HOST_NAME
+FROM SYSIBMADM.ENV_SYS_INFO;
+
+IBM i	7	4	*******************
+
+```
+
+
+
 
