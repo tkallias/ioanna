@@ -30,9 +30,7 @@ IBM i	7	4	*******************
 
 ```
 
-ΕΠΕΣΑΝ ΤΑ ΠΡΩΤΑ ΧΙΟΝΙΑ ΣΤΗΝ ΑΤΤΙΚΗ
-
-https://pbs.twimg.com/media/HY3zVg1XcAAH3-R?format=jpg&name=large
+https://www.mixcloud.com/LastChance/25-years-best-926-wed-dec-09-dimitris-papaspyropoulos/
 
 ```
 
