@@ -34,4 +34,10 @@ https://www.mixcloud.com/LastChance/25-years-best-926-wed-dec-09-dimitris-papasp
 
 ```
 
+https://pbs.twimg.com/media/HZi89HeaYAAhUlu?format=jpg&name=medium
+
+Φίλος, έχεις πρόβλημα με την Κέιτ;
+
+
+
 
