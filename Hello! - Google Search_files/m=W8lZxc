@@ -1,8 +1,0 @@
-"use strict";loaded_g_0(function(_){var window=this;
-_.v("W8lZxc");
-var bjd=class extends _.Nu{constructor(a){super(a.la,{na:new Set([1,2,3])});this.response=a}ba(){var a=this.fa.Gutj1e,b=this.fa.sVgDBd,c=this.fa.hGNSsc,d=c===void 0?!1:c,e=_.BE?_.Hp(_.Ns):void 0,f=_.BE?void 0:_.Gp(_.Ns),g=_.zF({enabled:d}),k=this.ga(0,"div"),l=_.Hp(_.Px(k,_.WC),{optional:!0}),m=this.va("keyFje",async n=>{var p=_.F,q=_.F;try{n instanceof Event&&(n.preventDefault(),n.stopPropagation());let t=n instanceof Event?n.target:n,u=t.closest('button, [role="button"]')??t.querySelector('button, [role="button"]')??
-t,w=_.Cgd(a,u,{Hoa:y=>{if(y.aa()===114){y=y.clone();var z=new _.FE,A=l();(A=A?A.bc():_.VK(k.value))&&_.KJ(z,A);(A=_.XK(k.value))&&_.Yi(z,37,A);A=_.WK(k.value);A!==null&&_.LJ(z,A);_.JE(y,30);_.MJ(y.ga(),z)}return y}}),x=w?.Gia;if(x){g();var r=e?e():f;if(r){let y=q(await p(r));q(await p(y.showViewerLite(x)))}}else _.XB(Error(w?.bca?"AboutThisResult fell back to non-viewer ATR URL":"AboutThisResult failed to resolve ATR viewer config"),{ag:{op:"aboutThisResult:openAtrViewer"},level:0,oV:!0})}finally{p()}});
-this.va("ZSaBld",()=>{var n=b?k.value?.closest(".DBNuff"):k.value;n&&m(n)});this.oa("ZUljYd",function(n){m(n.event)},{pa:!0})}aa(){return super.aa()}da(){return ajd}};bjd.prototype.$wa$p2ggSe=function(){return this.da};bjd.prototype.$wa$QyQmSc=function(){return this.aa};bjd.prototype.$wa$kXCA5e=function(){return this.ba};var ajd=[["Gutj1e",(0,_.$id)()],"sVgDBd","hGNSsc"];_.V(_.We("W8lZxc#mkmCMd","W8lZxc",[_.Gv]),bjd);
-_.H();
-});
-// Google Inc.
